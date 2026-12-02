@@ -14,6 +14,7 @@ OC.L10N.register(
     "Users" : "Gebruikers",
     "Groups" : "Groepen",
     "Send" : "Verzenden",
-    "Room name" : "Kamernaam"
+    "Room name" : "Kamernaam",
+    "New room" : "Nieuwe ruimte"
 },
 "nplurals=2; plural=(n != 1);");

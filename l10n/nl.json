@@ -12,6 +12,7 @@
     "Users" : "Gebruikers",
     "Groups" : "Groepen",
     "Send" : "Verzenden",
-    "Room name" : "Kamernaam"
+    "Room name" : "Kamernaam",
+    "New room" : "Nieuwe ruimte"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }
