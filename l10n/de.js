@@ -13,7 +13,7 @@ OC.L10N.register(
     "You haven't created any room yet" : "Du hast bislang keinen Raum erstellt.",
     "Create a room" : "Raum erstellen",
     "No selected room" : "Kein Raum ausgewählt",
-    "Excalidraw admin options saved" : "Excalidraw-Verwaltungseinstellungen gespeichert",
+    "Excalidraw admin options saved" : "Excalidraw-Administrationseinstellungen gespeichert",
     "Failed to save Excalidraw options" : "Excalidraw-Einstellungen konnten nicht gespeichert werden",
     "Excalidraw whiteboard integration" : "Excalidraw-Whiteboard-Integration",
     "Excalidraw instance address" : "Excalidraw-Instanzadresse",
