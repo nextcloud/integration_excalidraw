@@ -1,5 +1,8 @@
 # Excalidraw integration in Nextcloud
 
+> [!WARNING]
+> This app is deprecated and no longer maintained. Please use [Whiteboard](https://apps.nextcloud.com/apps/whiteboard) ([GitHub](https://github.com/nextcloud/whiteboard)) instead.
+
 [Excalidraw](https://excalidraw.com/)
 
 This integration app lets users create Excalidraw boards, share board links and open boards directly in Nextcloud.
