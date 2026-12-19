@@ -33,7 +33,7 @@ OC.L10N.register(
     "Choose color" : "Kleur kiezen",
     "Cancel" : "Annuleren",
     "Create" : "Maken",
-    "You created a conversation with {name}" : "Je maakte een gesprek met {name}",
+    "You created a conversation with {name}" : "Je hebt een gesprek met {name} gemaakt",
     "Failed to join" : "Deelnemen mislukt",
     "You joined {name}" : "Je neemt deel aan {name}",
     "Excalidraw room \"{name}\": {link}" : "Excalidraw-ruimte \"{name}\": {link}",
