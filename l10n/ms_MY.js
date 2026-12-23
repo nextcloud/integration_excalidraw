@@ -1,6 +1,7 @@
 OC.L10N.register(
     "integration_excalidraw",
     {
+    "Disabled" : "Dinyahdayakan",
     "Delete" : "Padam",
     "Cancel" : "Batal",
     "Create" : "Buat",

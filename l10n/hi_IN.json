@@ -1,0 +1,9 @@
+{ "translations": {
+    "Disabled" : "अक्षम",
+    "Delete" : "Delete",
+    "Cancel" : "Cancel",
+    "Create" : "बनाएँ",
+    "Users" : "उपयोगकर्ता",
+    "Groups" : "समूह"
+},"pluralForm" :"nplurals=2; plural=(n != 1);"
+}
