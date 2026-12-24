@@ -1,6 +1,7 @@
 OC.L10N.register(
     "integration_excalidraw",
     {
+    "Copy to clipboard" : "An d'Tëschenoflag kopéieren",
     "Enabled" : "Aktivéiert",
     "Disabled" : "Deaktivéiert",
     "Delete" : "Läschen",

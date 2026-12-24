@@ -1,6 +1,7 @@
 OC.L10N.register(
     "integration_excalidraw",
     {
+    "Copy to clipboard" : "Copïo i'r clipfwrdd",
     "Enabled" : "Galluogwyd",
     "Disabled" : "Analluogwyd",
     "Delete" : "Dileu",

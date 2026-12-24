@@ -1,6 +1,7 @@
 OC.L10N.register(
     "integration_excalidraw",
     {
+    "Copy to clipboard" : "Kopiraj u međuspremnik",
     "Enabled" : "Aktivirano",
     "Disabled" : "Onemogućeno",
     "Delete" : "Obriši",
