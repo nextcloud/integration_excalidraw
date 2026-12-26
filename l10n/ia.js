@@ -1,6 +1,7 @@
 OC.L10N.register(
     "integration_excalidraw",
     {
+    "Copy to clipboard" : "Copia al area de transferentia",
     "Enabled" : "Activate",
     "Delete" : "Deler",
     "Cancel" : "Cancellar",

@@ -1,6 +1,7 @@
 OC.L10N.register(
     "integration_excalidraw",
     {
+    "Copy to clipboard" : "Salin ke papan keratan",
     "Disabled" : "Dinyahdayakan",
     "Delete" : "Padam",
     "Cancel" : "Batal",

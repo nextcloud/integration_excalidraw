@@ -1,6 +1,7 @@
 OC.L10N.register(
     "integration_excalidraw",
     {
+    "Copy to clipboard" : "Kopieer na knipbord",
     "Delete" : "Skrap",
     "Cancel" : "Kanselleer",
     "Create" : "Skep",
