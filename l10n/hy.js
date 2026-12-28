@@ -1,6 +1,7 @@
 OC.L10N.register(
     "integration_excalidraw",
     {
+    "Disabled" : "Disabled",
     "Delete" : "հեռացնել",
     "Cancel" : "ընդհատել",
     "Create" : "Ստեղծել",

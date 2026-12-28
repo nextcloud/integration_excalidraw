@@ -1,6 +1,8 @@
 { "translations": {
+    "Disabled" : "Disabled",
     "Delete" : "Strika",
     "Cancel" : "strika",
-    "Groups" : "Bólkar"
+    "Groups" : "Bólkar",
+    "Send" : "Send"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

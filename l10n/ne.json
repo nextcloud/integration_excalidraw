@@ -1,0 +1,7 @@
+{ "translations": {
+    "Disabled" : "Disabled",
+    "Delete" : "Delete",
+    "Cancel" : "Cancel",
+    "Send" : "Send"
+},"pluralForm" :"nplurals=2; plural=(n != 1);"
+}

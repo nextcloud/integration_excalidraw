@@ -7,6 +7,7 @@ OC.L10N.register(
     "Cancel" : "Cancelar",
     "Create" : "Crear",
     "Users" : "Usuarios",
-    "Groups" : "Grupos"
+    "Groups" : "Grupos",
+    "Send" : "Send"
 },
 "nplurals=2; plural=(n != 1);");

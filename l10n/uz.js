@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "Connected accounts" : "Ulangan akkauntlar",
     "Enabled" : "Yoqilgan",
+    "Disabled" : "Disabled",
     "Delete" : "O'chirish",
     "Cancel" : "Bekor qilish",
     "Create" : "Yaratish",

@@ -1,7 +1,7 @@
 OC.L10N.register(
     "integration_excalidraw",
     {
-    "Connected accounts" : "已連線的帳號",
+    "Connected accounts" : "已連結的帳號",
     "Excalidraw integration" : "Excalidraw 整合",
     "Excalidraw" : "Excalidraw",
     "Collaborative whiteboard integration" : "協作白板整合",

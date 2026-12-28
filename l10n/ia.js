@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "Copy to clipboard" : "Copia al area de transferentia",
     "Enabled" : "Activate",
+    "Disabled" : "Disabled",
     "Delete" : "Deler",
     "Cancel" : "Cancellar",
     "Create" : "Crear",

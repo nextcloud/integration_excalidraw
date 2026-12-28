@@ -7,6 +7,7 @@ OC.L10N.register(
     "Cancel" : "Cancel",
     "Create" : "बनाएँ",
     "Users" : "उपयोगकर्ता",
-    "Groups" : "समूह"
+    "Groups" : "समूह",
+    "Send" : "Send"
 },
 "nplurals=2; plural=(n != 1);");
