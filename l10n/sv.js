@@ -15,7 +15,7 @@ OC.L10N.register(
     "No selected room" : "Inget rum är valt",
     "Excalidraw admin options saved" : "Excalidraw-inställningarna har sparats",
     "Failed to save Excalidraw options" : "Det gick inte att spara Excalidraw-inställningarna",
-    "Excalidraw whiteboard integration" : "Integrering med Excalidraws whiteboard",
+    "Excalidraw whiteboard integration" : "Integrering med Excalidraw för whiteboard",
     "Excalidraw instance address" : "Excalidraw-instansens adress",
     "Instance address" : "Instansens adress",
     "Open Excalidraw links in Nextcloud" : "Öppna Excalidraw-länkar i Nextcloud",
